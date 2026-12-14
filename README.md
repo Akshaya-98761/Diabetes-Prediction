@@ -44,3 +44,8 @@ This notebook covers **Exploratory Data Analysis (EDA)** on a diabetes dataset (
 ## Usage
 1. Place `as 8 diabetes (1).csv` in your working directory (or update `os.chdir(...)` to match your local path).
 2. Open the notebook in Jupyter Notebook or JupyterLab and run the cells sequentially.
+## screen shots
+### diabetes_prediction_teb
+
+<img width="884" height="401" alt="Screenshot 2026-12-14 164747" src="https://github.com/user-attachments/assets/cd6db141-cb4e-4618-98ed-c39ab2edf794" />
+<img width="922" height="410" alt="Screenshot 2026-12-14 164804" src="https://github.com/user-attachments/assets/9b5d3c29-4a01-4a93-b321-1988ad66af44" />
