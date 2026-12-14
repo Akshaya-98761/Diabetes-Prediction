@@ -2,6 +2,7 @@
 
 ## Overview
 This notebook covers **Exploratory Data Analysis (EDA)** on a diabetes dataset (`as 8 diabetes (1).csv`) as part of Data Science Assignment 8 (Logistic Regression).
+🔗 **Live Web App:** [https://diabetes-prediction-d654zyermyp8uvoappwfmkb.streamlit.app/](https://diabetes-prediction-d654zyermyp8uvoappwfmkb.streamlit.app/)
 
 ## Dataset Summary
 * **File:** `as 8 diabetes (1).csv`
